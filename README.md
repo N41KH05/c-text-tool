@@ -18,7 +18,6 @@ X) Exit the program
 - Input is read with `fgets` and the length is always checked, so text can't overflow the buffer.
 - Each feature is its own small function, called from a `switch` in the main loop.
 - Options G and H read from and write to `string.txt` in the current folder.
-- Y counts as a vowel, as it does in Finnish.
 
 ## Building
 
